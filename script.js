@@ -520,11 +520,11 @@ generateBtn.addEventListener('click', () => {
         
         const downloadBtn = document.createElement('a');
         downloadBtn.href = dataUrl;
-        downloadBtn.download = `${cName}.png`;
+        downloadBtn.download = `${cName}.webp`;
         downloadBtn.className = 'secondary-btn';
         downloadBtn.style.display = 'inline-block';
         downloadBtn.style.textDecoration = 'none';
-        downloadBtn.textContent = 'Descargar PNG';
+        downloadBtn.textContent = 'Descargar WEBP';
         
         item.appendChild(img);
         item.appendChild(title);
